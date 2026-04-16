@@ -1,0 +1,14 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "nombre": "Administrador",
+    "rol": "admin"
+  },
+  {
+    "username": "operador",
+    "password": "rpa2024",
+    "nombre": "Operador RPA",
+    "rol": "viewer"
+  }
+]

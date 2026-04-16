@@ -1,0 +1,994 @@
+[
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "servidor": "F1S00362",
+    "queue": "Q_Ofertas_Tiendas_(RPA00173)",
+    "contactos": [
+      "chfortiz@sodimac.cl",
+      "dmendezn@sodimac.cl",
+      "idonosop@Sodimac.cl",
+      "jerojas@sodimac.cl",
+      "pepasten@Falabella.cl",
+      "jpvaldebenito@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 1,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "00:15",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "servidor": "F1S01643",
+    "queue": "Q_Desactivacion_Cuentas_ODBMS_(RPA00181)",
+    "contactos": [
+      "ralealv@falabella.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 2,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "02:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "servidor": "F1S00361",
+    "queue": "Q_Validación_Folios_(RPA00156)",
+    "contactos": [
+      "pespina@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 3,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "04:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "servidor": "F1S01647",
+    "queue": "Q_Cierre_Cancel_Site_(RPA00178)",
+    "contactos": [
+      "Nicolas Escarate ; Eliza Carrasco Rojas"
+    ],
+    "ejecuciones": [
+      {
+        "id": 4,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "07:43",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "servidor": "F1cloud3014",
+    "queue": "Q_Cierre_Reclamos_(RPA00175)",
+    "contactos": [
+      "Nicolas Escarate ; Eliza Carrasco Rojas"
+    ],
+    "ejecuciones": [
+      {
+        "id": 5,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "08:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "servidor": "F1cloud3015",
+    "queue": "MARCAJE NCR\n-Queue Regional\n-Queue Tienda",
+    "contactos": [
+      "psanmartin@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 6,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "08:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "servidor": "F1S01643",
+    "queue": "Q_Eliminacion_cuentas_wmos_2006\nQ_Eliminacion_cuentas_wmos_2017_bli\nQ_Eliminacion_cuentas_wmos_2017_coronel\nQ_Eliminacion_cuentas_wmos_2017_loespejo\nQ_Eliminacion_cuentas_wmos_2019_1901\nQ_Eliminacion_cuentas_wmos_2019_1902\nQ_Eliminacion_cuentas_wmos_2019_bli",
+    "contactos": [
+      "SoporteOperacionalCDS@Falabella.cl",
+      "SoporteOperacionalZonaNorte@Sodimac.cl",
+      "SoporteCDC@Falabella.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 7,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "08:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "servidor": "F1S01648",
+    "queue": "Q_Reseteo_Cuentas_(RPA00164)",
+    "contactos": [
+      "pespina@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 8,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "08:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "servidor": "F1S01411",
+    "queue": "Q_Codigos_Rojos_(RPA00165)\nQ_Codigos_Rojos_Tienda_(RPA00165)",
+    "contactos": [
+      "lalmonacid@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 9,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "08:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "servidor": "F1S00362",
+    "queue": "CV-PagoFactura",
+    "contactos": [
+      "maricuevas@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 10,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "09:00",
+        "activo": true,
+        "hora_fin": "19:00",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "servidor": "F1S01644",
+    "queue": "Q_Cambio_Estado_ASL_(RPA00155)",
+    "contactos": [
+      "maricuevas@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 11,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "09:00",
+        "activo": true,
+        "hora_fin": "19:00",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "servidor": "F1cloud3014",
+    "queue": "Q_Variacion_mt3",
+    "contactos": [
+      "psanmartin@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 12,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "09:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "servidor": "F1S01643",
+    "queue": "Q_Eficiencia_(RPA00177)",
+    "contactos": [
+      "Recursos humanos : Ester Baeza"
+    ],
+    "ejecuciones": [
+      {
+        "id": 13,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "09:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "servidor": "F1S01647",
+    "queue": "Q_Linea de credito",
+    "contactos": [
+      "dbaeza@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 14,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "10:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "servidor": "F1S01410",
+    "queue": "Q_Cliente_Desbloqueo_(RPA00143)",
+    "contactos": [
+      "dbaeza@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 15,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "10:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": "Jueves"
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "servidor": "F1S01643",
+    "queue": "Q_Flujo_Comunicacional_(RPA00176)",
+    "contactos": [
+      "Recursos humanos : Ester Baeza"
+    ],
+    "ejecuciones": [
+      {
+        "id": 16,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "10:15",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "servidor": "F1cloud3014",
+    "queue": "Q_Carga_SFTP_(RPA00163)",
+    "contactos": [
+      "maricuevas@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 17,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "11:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "servidor": "F1S01649",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 18,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "12:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "servidor": "F1cloud3025",
+    "queue": "Q_Cobros_Incorrectos_(RPA00151)",
+    "contactos": [
+      "maricuevas@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 19,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "13:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "servidor": "F1S01643",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 20,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "14:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": "L,M,M,J,V"
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "servidor": "F1S01643",
+    "queue": "Q_Desactivacion_Cuentas_UXPOS_(RPA00179)",
+    "contactos": [
+      "ralealv@Falabella.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 21,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "16:40",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "servidor": "F1S01643",
+    "queue": "Q_Desactivacion_Cuentas_DAD_Tienda_(RPA00180)",
+    "contactos": [
+      "ralealv@Falabella.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 22,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "17:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "servidor": "F1S01643",
+    "queue": "Q_Pechera_(RPA00170)",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 23,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "17:40",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 24,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "18:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 25,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "18:40",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "servidor": "F1S01649",
+    "queue": "Q_Actualizar_Dolar_(RPA00186)",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 26,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "19:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "servidor": "F1cloud3015",
+    "queue": "Q_bajas_cuentas_totem_(RPA00192)",
+    "contactos": [
+      "aulloaz@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 27,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "19:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 28,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "19:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "servidor": "F1S01643",
+    "queue": "Q_Desactivacion_Cuentas_DAD_Transporte_(RPA00182)",
+    "contactos": [
+      "ralealv@Falabella.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 29,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "19:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "servidor": "F1cloud3025",
+    "queue": "Q_Descargar_archivo_promociones_(RPA00188)",
+    "contactos": [
+      "mmoller@sodimac.cl",
+      "pmrodriguezs@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 30,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "20:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 31,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "20:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 32,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "20:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 33,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "21:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "servidor": "F1S01643",
+    "queue": "Q_Desvinculacion_Dicom_Continental_(RPA00169)",
+    "contactos": [
+      "ctroncoso@sodimac.cl",
+      "aruz@sodimac.cl"
+    ],
+    "ejecuciones": [
+      {
+        "id": 34,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "21:00",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "servidor": "F1cloud3015",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 35,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "21:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "servidor": "F1S01643",
+    "queue": "Q_SPR_Recursos_humanos_(RPA00174)",
+    "contactos": [],
+    "ejecuciones": [
+      {
+        "id": 36,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "21:30",
+        "activo": true,
+        "hora_fin": "",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "servidor": "F1S00362",
+    "queue": "CV - Cierre de Tienda",
+    "contactos": [
+      "Debemos comunicarnos con la persona de turno de continuidad "
+    ],
+    "ejecuciones": [
+      {
+        "id": 37,
+        "dias": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hora": "22:30",
+        "activo": true,
+        "hora_fin": "23:40",
+        "duracion": ""
+      }
+    ],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "servidor": "F1S01645",
+    "queue": "Q_Carga_Promociones_Pangui_(RPA00166)",
+    "contactos": [],
+    "ejecuciones": [],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00167",
+    "nombre": "Compensación por quiebre API",
+    "servidor": "F1S00361",
+    "queue": "",
+    "contactos": [],
+    "ejecuciones": [],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00168",
+    "nombre": "Linea de crédito Masivo",
+    "servidor": "F1S01647",
+    "queue": "Q_Linea de credito Masivo",
+    "contactos": [],
+    "ejecuciones": [],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00171",
+    "nombre": "Marcaje NCR",
+    "servidor": "F1S00361",
+    "queue": "Q_Marcaje_NCR_(RPA00171)",
+    "contactos": [],
+    "ejecuciones": [],
+    "carga_promedio": null
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "servidor": "F1S00363",
+    "queue": "Q_Remates_(RPA00189)\nQ_Remates_2(RPA00189)",
+    "contactos": [],
+    "ejecuciones": [],
+    "carga_promedio": null
+  }
+]

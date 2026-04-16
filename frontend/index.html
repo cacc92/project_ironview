@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel RPA — Monitor de Robots</title>
+
+    <!-- Vendors -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- App styles -->
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Auth guard — redirect to login if no session -->
+    <script src="js/auth.js?v=6"></script>
+    <script>requireAuth();</script>
+    <!-- ════════════════ SIDEBAR ════════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-icon">🤖</div>
+        <span>Panel RPA</span>
+      </div>
+
+      <a class="nav-item-custom active" onclick="showView('dashboard')">
+        <i class="bi bi-grid-1x2-fill"></i> Dashboard
+      </a>
+      <a class="nav-item-custom" onclick="showView('robots')">
+        <i class="bi bi-robot"></i> Robots
+      </a>
+      <a class="nav-item-custom" onclick="showView('historial')">
+        <i class="bi bi-table"></i> Historial
+      </a>
+      <a class="nav-item-custom" onclick="showView('alertas')">
+        <i class="bi bi-bell"></i> Alertas
+        <span
+          id="alertBadge"
+          style="
+            display: none;
+            margin-left: auto;
+            background: var(--danger);
+            color: #fff;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 1px 6px;
+            border-radius: 20px;
+          "
+        ></span>
+      </a>
+      <a class="nav-item-custom" onclick="showView('calendario')">
+        <i class="bi bi-calendar3"></i> Calendario
+      </a>
+
+      <div class="sidebar-footer">v1.0 · Panel RPA</div>
+    </aside>
+
+    <!-- ════════════════ MAIN ════════════════ -->
+    <main class="main">
+      <!-- Topbar -->
+      <div class="topbar">
+        <div>
+          <div class="topbar-title">Monitor de <span>Robots RPA</span></div>
+          <div class="last-updated" id="lastUpdated">
+            <span class="status-dot"></span>
+            Cargando datos...
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn-load" onclick="loadData()">
+            <i class="bi bi-arrow-clockwise"></i> Actualizar
+          </button>
+          <button id="btnTurno" class="btn-turno" onclick="openTurnoModal()">
+            <i class="bi bi-person-dash"></i> Sin turno
+          </button>
+          <button
+            id="btnWA"
+            class="btn-wa unconfigured"
+            onclick="openWAModal()"
+          >
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </button>
+          <div class="profile-wrap" id="profileWrap">
+            <button class="session-pill" onclick="toggleProfileMenu(event)" id="btnProfile">
+              <i class="bi bi-person-circle"></i>
+              <span id="sessionName"></span>
+              <i class="bi bi-chevron-down" style="font-size:10px;margin-left:2px;"></i>
+            </button>
+            <div class="profile-menu hidden" id="profileMenu">
+              <div class="profile-menu-header">
+                <div id="profileMenuName" style="font-weight:600;font-size:13px;"></div>
+                <div id="profileMenuRol" style="font-size:11px;color:var(--muted);text-transform:capitalize;"></div>
+              </div>
+              <div class="profile-menu-divider"></div>
+              <button class="profile-menu-item danger" onclick="doLogout()">
+                <i class="bi bi-box-arrow-right"></i> Cerrar sesión
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Source bar — executions -->
+      <div class="source-bar">
+        <label><i class="bi bi-activity me-1"></i> Ejecuciones:</label>
+        <select id="fileFormat" onchange="onFormatChange()">
+          <option value="json">JSON</option>
+          <option value="csv">CSV</option>
+        </select>
+        <input
+          type="file"
+          id="fileInput"
+          accept=".json,.csv"
+          onchange="handleFileUpload(this)"
+        />
+        <button class="btn-load" onclick="loadDefaultData()">
+          <i class="bi bi-arrow-clockwise"></i> Recargar
+        </button>
+
+        <div
+          style="
+            width: 1px;
+            height: 20px;
+            background: var(--border);
+            margin: 0 4px;
+          "
+        ></div>
+
+        <label><i class="bi bi-robot me-1"></i> Robots:</label>
+        <span id="robotFileStatus" style="font-size: 12px; color: var(--muted)"
+          >—</span
+        >
+        <label
+          class="btn-load"
+          style="cursor: pointer; margin: 0; font-size: 12px; padding: 6px 12px"
+        >
+          <i class="bi bi-upload"></i> robots.json
+          <input
+            type="file"
+            accept=".json"
+            style="display: none"
+            onchange="handleRobotsUpload(this)"
+          />
+        </label>
+        <button
+          class="btn-load"
+          onclick="exportRobotsFile()"
+          style="
+            font-size: 12px;
+            padding: 6px 12px;
+            background: var(--bg-card2);
+            border: 1px solid var(--border);
+            color: var(--text);
+          "
+        >
+          <i class="bi bi-download"></i>
+        </button>
+      </div>
+
+      <!-- ─── VIEW: DASHBOARD ─── -->
+      <div id="view-dashboard">
+        <div class="kpi-grid">
+          <div class="kpi-card blue">
+            <div class="kpi-label">Total Ejecuciones</div>
+            <div class="kpi-value" id="kpi-total">—</div>
+            <div class="kpi-sub" id="kpi-total-sub">—</div>
+            <i class="bi bi-play-circle kpi-icon"></i>
+          </div>
+          <div class="kpi-card green">
+            <div class="kpi-label">Tasa de Éxito</div>
+            <div class="kpi-value" id="kpi-tasa">—</div>
+            <div class="kpi-sub" id="kpi-tasa-sub">—</div>
+            <i class="bi bi-check-circle kpi-icon"></i>
+          </div>
+          <div class="kpi-card yellow">
+            <div class="kpi-label">Datos Procesados</div>
+            <div class="kpi-value" id="kpi-procesados">—</div>
+            <div class="kpi-sub" id="kpi-procesados-sub">—</div>
+            <i class="bi bi-database kpi-icon"></i>
+          </div>
+          <div class="kpi-card red">
+            <div class="kpi-label">Total Errores</div>
+            <div class="kpi-value" id="kpi-errores">—</div>
+            <div class="kpi-sub" id="kpi-errores-sub">—</div>
+            <i class="bi bi-exclamation-triangle kpi-icon"></i>
+          </div>
+        </div>
+
+        <div class="charts-row">
+          <div class="chart-card chart-wide">
+            <div class="chart-title">
+              <i class="bi bi-bar-chart-line"></i> Ejecuciones por Día
+            </div>
+            <div class="chart-container" style="height: 220px">
+              <canvas id="chartEjecuciones"></canvas>
+            </div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">
+              <i class="bi bi-pie-chart"></i> Estado Global
+            </div>
+            <div class="chart-container" style="height: 220px">
+              <canvas id="chartEstado"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="charts-row">
+          <div class="chart-card chart-wide">
+            <div class="chart-title">
+              <i class="bi bi-activity"></i> Datos Procesados vs Completados por
+              Robot
+            </div>
+            <div class="chart-container" style="height: 220px">
+              <canvas id="chartProcVsComp"></canvas>
+            </div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">
+              <i class="bi bi-bug"></i> Errores por Robot
+            </div>
+            <div class="chart-container" style="height: 220px">
+              <canvas id="chartErrores"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-title" style="margin-bottom: 12px">
+          <i
+            class="bi bi-robot"
+            style="color: var(--accent); font-size: 15px"
+          ></i>
+          Estado por Robot
+        </div>
+        <div class="robot-grid" id="robotGrid"></div>
+      </div>
+
+      <!-- ─── VIEW: ROBOTS ─── -->
+      <div id="view-robots" style="display:none">
+        <div class="robots-layout">
+
+          <!-- LEFT: catalog list -->
+          <div class="robots-list-panel">
+            <div class="robots-list-header">
+              <span id="robotCatalogCount" style="font-size:12px;color:var(--muted);font-weight:600;"></span>
+              <input id="robotSearch" class="robots-search" type="text" placeholder="Buscar robot..." oninput="filterRobotList(this.value)" />
+            </div>
+            <div id="robotCatalogList"></div>
+          </div>
+
+          <!-- RIGHT: detail -->
+          <div class="robots-detail-panel">
+
+            <!-- empty state — no robot selected -->
+            <div id="robotDetailEmpty" class="empty-state" style="padding:60px 0;">
+              <i class="bi bi-robot"></i>
+              <p>Selecciona un robot del listado para ver su detalle.</p>
+            </div>
+
+            <!-- detail content — shown when robot is selected -->
+            <div id="robotDetailContent" style="display:none">
+              <div class="robots-detail-header">
+                <div style="flex:1;min-width:0;">
+                  <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px;">
+                    <span id="rdCode" class="robot-code" style="font-size:14px;"></span>
+                    <span id="rdStatus" class="badge-estado"></span>
+                  </div>
+                  <div id="rdName" style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px;"></div>
+                  <div id="rdMeta"></div>
+                </div>
+                <button class="btn-secondary" style="font-size:12px;padding:6px 12px;flex-shrink:0;" onclick="openScheduleModal(State.selectedRobot)">
+                  <i class="bi bi-calendar-plus"></i> Editar horario
+                </button>
+              </div>
+
+              <!-- no data placeholder -->
+              <div id="robotNoData" style="display:none;">
+                <div class="empty-state" style="padding:48px 0;border:1px solid var(--border);border-radius:14px;background:var(--bg-card);">
+                  <i class="bi bi-database-slash"></i>
+                  <p>Sin datos de ejecución para este robot.<br>Carga un archivo executions.json para ver el historial.</p>
+                </div>
+              </div>
+
+              <!-- charts + table (shown when has data) -->
+              <div id="robotHasData" style="display:none;">
+                <div class="robots-kpi-row">
+                  <div class="robot-kpi-card"><div class="robot-kpi-val" id="rd-total">—</div><div class="robot-kpi-lbl">Ejecuciones</div></div>
+                  <div class="robot-kpi-card"><div class="robot-kpi-val green" id="rd-tasa">—</div><div class="robot-kpi-lbl">Tasa éxito</div></div>
+                  <div class="robot-kpi-card"><div class="robot-kpi-val blue" id="rd-proc">—</div><div class="robot-kpi-lbl">Procesados</div></div>
+                  <div class="robot-kpi-card"><div class="robot-kpi-val red" id="rd-err">—</div><div class="robot-kpi-lbl">Errores</div></div>
+                </div>
+
+                <div class="charts-row">
+                  <div class="chart-card chart-wide">
+                    <div class="chart-title"><i class="bi bi-graph-up"></i> Historial de ejecuciones</div>
+                    <div class="chart-container" style="height:220px"><canvas id="chartRobotHist"></canvas></div>
+                  </div>
+                  <div class="chart-card">
+                    <div class="chart-title"><i class="bi bi-pie-chart"></i> Estados</div>
+                    <div class="chart-container" style="height:220px"><canvas id="chartRobotPie"></canvas></div>
+                  </div>
+                </div>
+
+                <div class="table-card">
+                  <div class="table-header">
+                    <div class="chart-title" style="margin:0">Ejecuciones del robot</div>
+                  </div>
+                  <div id="robotDetailTable"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── VIEW: HISTORIAL ─── -->
+      <div id="view-historial" style="display: none">
+        <div class="table-card">
+          <div class="table-header">
+            <div class="chart-title" style="margin: 0">
+              <i class="bi bi-table"></i> Historial Completo
+            </div>
+            <div
+              style="
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                flex-wrap: wrap;
+              "
+            >
+              <div class="filter-chips" style="margin: 0" id="estadoFilter">
+                <button
+                  class="chip active"
+                  onclick="setEstadoFilter(this, 'todos')"
+                >
+                  Todos
+                </button>
+                <button class="chip" onclick="setEstadoFilter(this, 'Exitoso')">
+                  Exitoso
+                </button>
+                <button class="chip" onclick="setEstadoFilter(this, 'Fallido')">
+                  Fallido
+                </button>
+                <button class="chip" onclick="setEstadoFilter(this, 'Parcial')">
+                  Parcial
+                </button>
+              </div>
+              <div class="search-wrapper">
+                <i class="bi bi-search"></i>
+                <input
+                  class="search-input"
+                  type="text"
+                  id="searchInput"
+                  placeholder="Buscar robot..."
+                  oninput="renderTable()"
+                />
+              </div>
+            </div>
+          </div>
+          <div id="mainTable"></div>
+        </div>
+      </div>
+
+      <!-- ─── VIEW: ALERTAS ─── -->
+      <div id="view-alertas" style="display: none">
+        <div id="waStatusBar" class="wa-status-bar unconfigured">
+          <i class="bi bi-whatsapp"></i>
+          <span id="waStatusText"
+            >WhatsApp no configurado — haz clic en el botón "WhatsApp" para
+            configurar.</span
+          >
+          <button
+            class="btn-wa"
+            style="margin-left: auto; padding: 5px 12px; font-size: 12px"
+            onclick="openWAModal()"
+          >
+            Configurar
+          </button>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+          "
+        >
+          <div class="chart-title" style="margin: 0">
+            <i class="bi bi-bell-fill"></i> Registro de Alertas
+          </div>
+          <button
+            class="btn-secondary"
+            style="font-size: 12px; padding: 6px 14px"
+            onclick="clearAlertLog()"
+          >
+            <i class="bi bi-trash"></i> Limpiar
+          </button>
+        </div>
+
+        <div class="table-card" style="padding: 16px">
+          <div id="alertLogContainer">
+            <div class="empty-state">
+              <i class="bi bi-bell-slash"></i>
+              <p>
+                Sin alertas registradas. Carga datos para que el panel evalúe
+                las condiciones.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 20px">
+          <div class="section-divider">Condiciones de alerta activas</div>
+          <div
+            class="table-card"
+            style="padding: 16px"
+            id="activeConditionsPanel"
+          >
+            <p style="color: var(--muted); font-size: 13px">
+              Configura las condiciones en el modal de WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── VIEW: CALENDARIO ─── -->
+      <div id="view-calendario" style="display: none">
+        <div class="cal-page">
+          <!-- Navigation toolbar -->
+          <div class="cal-toolbar">
+            <button
+              class="btn-secondary"
+              onclick="calPrevWeek()"
+              style="padding: 6px 12px"
+            >
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button class="btn-today" onclick="calGoToday()">Hoy</button>
+            <button
+              class="btn-secondary"
+              onclick="calNextWeek()"
+              style="padding: 6px 12px"
+            >
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <span id="calWeekLabel" class="cal-week-label"></span>
+          </div>
+
+          <!-- Main: grid + right panel -->
+          <div class="cal-main-layout">
+            <!-- Weekly grid -->
+            <div
+              id="calGrid"
+              style="
+                display: flex;
+                flex-direction: column;
+                min-height: 0;
+                overflow: hidden;
+              "
+            >
+              <div class="empty-state" style="padding: 48px 0">
+                <i class="bi bi-calendar-week"></i>
+                <p>
+                  Configura el horario de cada robot para ver el calendario.
+                </p>
+              </div>
+            </div>
+
+            <!-- Robot schedule panel -->
+            <div class="cal-right-panel">
+              <div class="cal-right-title">
+                <i class="bi bi-robot"></i> Robots Programados
+                <button class="btn-new-sched" onclick="openNewScheduleModal()" title="Nuevo horario">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+              <div id="calRobotList">
+                <div class="empty-state" style="padding: 20px 0">
+                  <i class="bi bi-robot"></i>
+                  <p>Carga robots.json para ver el catálogo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ─── MODAL: Turno ─── -->
+    <div
+      class="modal-overlay hidden"
+      id="turnoModal"
+      onclick="closeTurnoModalOutside(event)"
+    >
+      <div class="modal-box">
+        <div class="modal-title">
+          <i class="bi bi-person-badge" style="color: var(--accent)"></i>
+          Persona de Turno
+        </div>
+        <div class="modal-subtitle">
+          Define quién está de guardia. Las alertas de robots se enviarán
+          <strong>directamente a su WhatsApp</strong>, con prioridad sobre la
+          configuración global.
+        </div>
+
+        <div class="callmebot-guide">
+          <strong>Cómo obtener una API Key (1 vez por persona):</strong>
+          <ol>
+            <li>
+              Agrega el contacto <strong>+34 644 59 21 91</strong> a WhatsApp.
+            </li>
+            <li>
+              Envíale:
+              <code
+                style="
+                  background: rgba(79, 110, 247, 0.15);
+                  padding: 1px 5px;
+                  border-radius: 4px;
+                "
+                >I allow callmebot to send me messages</code
+              >
+            </li>
+            <li>
+              Recibirás tu <strong>API Key</strong> en respuesta (puede tardar 2
+              min).
+            </li>
+          </ol>
+        </div>
+
+        <div class="section-divider">Datos del turno</div>
+
+        <div class="form-group">
+          <label class="form-label"
+            ><i class="bi bi-person me-1"></i>Nombre de la persona</label
+          >
+          <input
+            class="form-input"
+            id="turnoNombre"
+            type="text"
+            placeholder="Ej: María González"
+          />
+        </div>
+        <div class="form-group">
+          <label class="form-label"
+            ><i class="bi bi-whatsapp me-1" style="color: #25d366"></i>Número
+            WhatsApp (con código de país)</label
+          >
+          <input
+            class="form-input"
+            id="turnoPhone"
+            type="tel"
+            placeholder="+56912345678"
+          />
+        </div>
+        <div class="form-group">
+          <label class="form-label"
+            ><i class="bi bi-key me-1"></i>API Key de CallMeBot</label
+          >
+          <input
+            class="form-input"
+            id="turnoApiKey"
+            type="text"
+            placeholder="123456"
+          />
+        </div>
+
+        <div class="turno-info-box">
+          <i
+            class="bi bi-info-circle-fill"
+            style="color: var(--accent); flex-shrink: 0; margin-top: 2px"
+          ></i>
+          <span
+            >Mientras haya una persona de turno activa,
+            <strong>todas las alertas</strong> de robots (fallos, errores,
+            ejecuciones faltantes) se enviarán a este número, sin importar la
+            configuración global de WhatsApp.</span
+          >
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn-test" onclick="sendTestTurno()">
+            <i class="bi bi-send"></i> Probar
+          </button>
+          <button class="btn-danger-outline" onclick="clearTurno()">
+            <i class="bi bi-person-x"></i> Limpiar turno
+          </button>
+          <button class="btn-secondary" onclick="closeTurnoModal()">
+            Cancelar
+          </button>
+          <button class="btn-primary" onclick="saveTurno()">
+            <i class="bi bi-person-check"></i> Guardar turno
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── MODAL: WhatsApp ─── -->
+    <div
+      class="modal-overlay hidden"
+      id="waModal"
+      onclick="closeWAModalOutside(event)"
+    >
+      <div class="modal-box">
+        <div class="modal-title">
+          <i class="bi bi-whatsapp" style="color: #25d366"></i> Configurar
+          Alertas WhatsApp
+        </div>
+        <div class="modal-subtitle">
+          Usa <strong>CallMeBot</strong> (gratuito) para recibir mensajes en
+          WhatsApp cuando un robot falle o supere el umbral de errores.
+        </div>
+
+        <div class="callmebot-guide">
+          <strong>Cómo obtener tu API Key (1 vez):</strong>
+          <ol>
+            <li>
+              Agrega el contacto <strong>+34 644 59 21 91</strong> a WhatsApp.
+            </li>
+            <li>
+              Envíale el mensaje:
+              <code
+                style="
+                  background: rgba(79, 110, 247, 0.15);
+                  padding: 1px 5px;
+                  border-radius: 4px;
+                "
+                >I allow callmebot to send me messages</code
+              >
+            </li>
+            <li>
+              Recibirás tu <strong>API Key</strong> en respuesta (puede tardar 2
+              min).
+            </li>
+          </ol>
+        </div>
+
+        <div class="section-divider">Credenciales</div>
+        <div class="form-group">
+          <label class="form-label"
+            >Número de WhatsApp (con código de país)</label
+          >
+          <input
+            class="form-input"
+            id="waPhone"
+            type="tel"
+            placeholder="+56912345678"
+          />
+        </div>
+        <div class="form-group">
+          <label class="form-label">API Key de CallMeBot</label>
+          <input
+            class="form-input"
+            id="waApiKey"
+            type="text"
+            placeholder="123456"
+          />
+        </div>
+
+        <div class="section-divider">Condiciones de alerta</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-info-title">Robot con estado Fallido</div>
+            <div class="toggle-info-desc">
+              Alerta cuando cualquier robot tenga estado "Fallido"
+            </div>
+          </div>
+          <label class="toggle"
+            ><input type="checkbox" id="alertFallido" checked /><span
+              class="toggle-slider"
+            ></span
+          ></label>
+        </div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-info-title">Robot con estado Parcial</div>
+            <div class="toggle-info-desc">
+              Alerta cuando cualquier robot tenga estado "Parcial"
+            </div>
+          </div>
+          <label class="toggle"
+            ><input type="checkbox" id="alertParcial" /><span
+              class="toggle-slider"
+            ></span
+          ></label>
+        </div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-info-title">
+              Tasa de error por encima del umbral
+            </div>
+            <div class="toggle-info-desc">
+              Alerta cuando errores / procesados supere el % indicado
+            </div>
+          </div>
+          <label class="toggle"
+            ><input type="checkbox" id="alertTasaErr" checked /><span
+              class="toggle-slider"
+            ></span
+          ></label>
+        </div>
+        <div class="form-row" style="margin-top: 10px">
+          <div class="form-group">
+            <label class="form-label">Umbral tasa error (%)</label>
+            <input
+              class="form-input"
+              id="alertTasaUmbral"
+              type="number"
+              value="10"
+              min="1"
+              max="100"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Errores absolutos máx.</label>
+            <input
+              class="form-input"
+              id="alertErrMax"
+              type="number"
+              value="20"
+              min="1"
+            />
+          </div>
+        </div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-info-title">
+              Errores absolutos superan máximo
+            </div>
+            <div class="toggle-info-desc">
+              Alerta cuando el total de errores de un robot supere el máximo
+            </div>
+          </div>
+          <label class="toggle"
+            ><input type="checkbox" id="alertErrAbs" /><span
+              class="toggle-slider"
+            ></span
+          ></label>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn-test" onclick="sendTestWA()">
+            <i class="bi bi-send"></i> Mensaje de prueba
+          </button>
+          <button class="btn-secondary" onclick="closeWAModal()">
+            Cancelar
+          </button>
+          <button class="btn-primary" onclick="saveWAConfig()">Guardar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── MODAL: Schedule Edit ─── -->
+    <div
+      class="modal-overlay hidden"
+      id="schedModal"
+      onclick="closeScheduleModalOutside(event)"
+    >
+      <div class="modal-box">
+        <div class="modal-title">
+          <i class="bi bi-calendar-check" style="color: var(--accent)"></i>
+          Programar Robot
+        </div>
+
+        <!-- Robot selector (shown only when creating new) -->
+        <div id="schedRobotSelectGroup" style="display:none;margin-bottom:4px;">
+          <label class="form-label"><i class="bi bi-robot me-1"></i>Robot</label>
+          <select class="form-input" id="schedRobotSelect"></select>
+        </div>
+
+        <div class="modal-subtitle" id="schedModalSubtitle"></div>
+        <span id="schedSlotCounter" style="display:none;font-size:11px;font-weight:600;color:var(--accent);margin-bottom:2px;"></span>
+
+        <div class="section-divider">Días de ejecución</div>
+        <div class="day-toggles">
+          <button class="day-toggle" data-day="1" onclick="this.classList.toggle('active')">Lun</button>
+          <button class="day-toggle" data-day="2" onclick="this.classList.toggle('active')">Mar</button>
+          <button class="day-toggle" data-day="3" onclick="this.classList.toggle('active')">Mié</button>
+          <button class="day-toggle" data-day="4" onclick="this.classList.toggle('active')">Jue</button>
+          <button class="day-toggle" data-day="5" onclick="this.classList.toggle('active')">Vie</button>
+          <button class="day-toggle" data-day="6" onclick="this.classList.toggle('active')">Sáb</button>
+          <button class="day-toggle" data-day="0" onclick="this.classList.toggle('active')">Dom</button>
+        </div>
+
+        <div class="section-divider">Hora programada</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Hora inicio</label>
+            <input class="form-input" id="schedHora" type="time" value="08:00" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Hora fin <span style="color:var(--muted);font-weight:400">(opcional)</span></label>
+            <input class="form-input" id="schedHoraFin" type="time" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Duración estimada <span style="color:var(--muted);font-weight:400">(opcional, ej: 45 min)</span></label>
+          <input class="form-input" id="schedDuracion" type="text" placeholder="ej: 45 min" />
+        </div>
+
+        <div class="section-divider">Estado</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-info-title">Programación activa</div>
+            <div class="toggle-info-desc">
+              Desactiva para pausar sin eliminar la configuración
+            </div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="schedActivo" checked />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="modal-footer">
+          <button
+            class="btn-secondary"
+            id="schedDeleteBtn"
+            style="
+              color: var(--danger);
+              border-color: var(--danger);
+              margin-right: auto;
+            "
+            onclick="deleteSchedule(editingRobot, editingSlotIdx)"
+          >
+            <i class="bi bi-trash"></i> Eliminar
+          </button>
+          <button class="btn-secondary" onclick="closeScheduleModal()">
+            Cancelar
+          </button>
+          <button class="btn-primary" onclick="saveScheduleModal()">
+            Guardar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════ VENDOR SCRIPTS ════════════════ -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+    <!-- ════════════════ APP SCRIPTS ════════════════ -->
+    <script src="js/state.js?v=6"></script>
+    <script src="js/charts.js?v=6"></script>
+    <script src="js/table.js?v=6"></script>
+    <script src="js/views.js?v=6"></script>
+    <script src="js/data.js?v=6"></script>
+    <script src="js/whatsapp.js?v=6"></script>
+    <script src="js/schedule.js?v=6"></script>
+    <script src="js/main.js?v=6"></script>
+  </body>
+</html>

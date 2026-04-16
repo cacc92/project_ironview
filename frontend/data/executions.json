@@ -1,0 +1,6248 @@
+[
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-05T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2905,
+    "completados": 2892,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-05T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2349,
+    "completados": 2332,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-05T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1863,
+    "completados": 1844,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-05T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 490,
+    "completados": 31,
+    "errores": 63
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-05T08:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 959,
+    "completados": 149,
+    "errores": 151
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-05T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1196,
+    "completados": 1189,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-05T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2507,
+    "completados": 2464,
+    "errores": 43
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2669,
+    "completados": 2659,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2990,
+    "completados": 2953,
+    "errores": 37
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2731,
+    "completados": 2679,
+    "errores": 52
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-05T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1428,
+    "completados": 1418,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-05T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 309,
+    "completados": 306,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-05T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1223,
+    "completados": 98,
+    "errores": 68
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-05T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1197,
+    "completados": 1176,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-05T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 843,
+    "completados": 829,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-05T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2568,
+    "completados": 2520,
+    "errores": 48
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-05T11:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2580,
+    "completados": 2533,
+    "errores": 47
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-05T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2997,
+    "completados": 2965,
+    "errores": 32
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-05T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2133,
+    "completados": 2093,
+    "errores": 40
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-05T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 863,
+    "completados": 854,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-05T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1396,
+    "completados": 162,
+    "errores": 66
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-05T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 963,
+    "completados": 163,
+    "errores": 172
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-05T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 708,
+    "completados": 701,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-05T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1055,
+    "completados": 1052,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-05T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2748,
+    "completados": 536,
+    "errores": 173
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-01-05T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2159,
+    "completados": 2138,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-01-05T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 967,
+    "completados": 951,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-01-05T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 924,
+    "completados": 913,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-01-05T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2588,
+    "completados": 432,
+    "errores": 154
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-01-05T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2982,
+    "completados": 418,
+    "errores": 192
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-01-05T20:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 506,
+    "completados": 43,
+    "errores": 184
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-01-05T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2642,
+    "completados": 2633,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-01-05T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 815,
+    "completados": 807,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "fecha": "2026-01-05T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1553,
+    "completados": 1531,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-01-05T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2828,
+    "completados": 2807,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-05T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 280,
+    "completados": 278,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-06T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1231,
+    "completados": 1219,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-06T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 507,
+    "completados": 501,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-06T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1669,
+    "completados": 1642,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-06T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2239,
+    "completados": 2230,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-06T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 496,
+    "completados": 489,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-06T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2265,
+    "completados": 2238,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-06T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 536,
+    "completados": 526,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00171",
+    "nombre": "Marcaje NCR",
+    "fecha": "2026-01-06T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2515,
+    "completados": 2496,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-06T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2919,
+    "completados": 2886,
+    "errores": 33
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-06T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 388,
+    "completados": 387,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-06T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1724,
+    "completados": 1703,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-06T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1406,
+    "completados": 336,
+    "errores": 186
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-06T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1079,
+    "completados": 260,
+    "errores": 135
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-06T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1697,
+    "completados": 111,
+    "errores": 117
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-06T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2566,
+    "completados": 2527,
+    "errores": 39
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-06T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1069,
+    "completados": 1065,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-06T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2789,
+    "completados": 2773,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-06T11:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 629,
+    "completados": 617,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-06T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1312,
+    "completados": 1291,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-06T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2092,
+    "completados": 2082,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-06T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1866,
+    "completados": 1861,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-06T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 2278,
+    "completados": 454,
+    "errores": 67
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-06T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1815,
+    "completados": 347,
+    "errores": 93
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-06T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 937,
+    "completados": 930,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-06T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1035,
+    "completados": 1028,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-06T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2179,
+    "completados": 429,
+    "errores": 78
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-01-06T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 547,
+    "completados": 547,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-01-06T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 967,
+    "completados": 955,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-01-06T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1147,
+    "completados": 1126,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-01-06T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1572,
+    "completados": 1555,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-01-06T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1428,
+    "completados": 221,
+    "errores": 66
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-01-06T20:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 740,
+    "completados": 129,
+    "errores": 185
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-01-06T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1856,
+    "completados": 1854,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-01-06T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1613,
+    "completados": 1601,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "fecha": "2026-01-06T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 491,
+    "completados": 488,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-01-06T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 426,
+    "completados": 425,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-06T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1312,
+    "completados": 1310,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-07T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1336,
+    "completados": 1321,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-07T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1143,
+    "completados": 1134,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-07T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2605,
+    "completados": 2585,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-07T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2339,
+    "completados": 2333,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-07T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1882,
+    "completados": 1860,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-07T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1946,
+    "completados": 1923,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-07T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1799,
+    "completados": 1786,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-07T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 814,
+    "completados": 804,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-07T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 776,
+    "completados": 775,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-07T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2821,
+    "completados": 2809,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-07T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2948,
+    "completados": 2933,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-07T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1452,
+    "completados": 1429,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-07T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1901,
+    "completados": 342,
+    "errores": 136
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-07T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1170,
+    "completados": 1147,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-07T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2260,
+    "completados": 2240,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-07T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 424,
+    "completados": 422,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-07T11:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2425,
+    "completados": 2384,
+    "errores": 41
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-07T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 496,
+    "completados": 489,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-07T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1183,
+    "completados": 1169,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-07T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1086,
+    "completados": 1076,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-07T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1940,
+    "completados": 233,
+    "errores": 132
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-07T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 874,
+    "completados": 208,
+    "errores": 175
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-07T17:40:00",
+    "estado": "Parcial",
+    "datos_procesados": 2213,
+    "completados": 1340,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-07T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2336,
+    "completados": 2312,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-07T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1143,
+    "completados": 199,
+    "errores": 145
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-01-07T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2933,
+    "completados": 2925,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-01-07T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1160,
+    "completados": 1155,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-01-07T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2238,
+    "completados": 2211,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-01-07T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 437,
+    "completados": 436,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-01-07T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 434,
+    "completados": 94,
+    "errores": 114
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-01-07T20:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1734,
+    "completados": 401,
+    "errores": 109
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-01-07T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2418,
+    "completados": 2372,
+    "errores": 46
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-01-07T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1332,
+    "completados": 1315,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "fecha": "2026-01-07T21:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 459,
+    "completados": 33,
+    "errores": 95
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-01-07T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2033,
+    "completados": 2013,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-07T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1624,
+    "completados": 1607,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-08T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 364,
+    "completados": 358,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-08T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 295,
+    "completados": 295,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-08T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1209,
+    "completados": 1193,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-08T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2224,
+    "completados": 2187,
+    "errores": 37
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-08T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2597,
+    "completados": 2586,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-08T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1388,
+    "completados": 1381,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-08T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1964,
+    "completados": 1963,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-08T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2862,
+    "completados": 2845,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-08T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1400,
+    "completados": 1379,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-08T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2924,
+    "completados": 2893,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-08T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1094,
+    "completados": 1091,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-08T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1902,
+    "completados": 1888,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-08T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2811,
+    "completados": 222,
+    "errores": 80
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-08T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1485,
+    "completados": 1460,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-08T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2820,
+    "completados": 2773,
+    "errores": 47
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "fecha": "2026-01-08T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1225,
+    "completados": 1224,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-08T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1503,
+    "completados": 1483,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-08T11:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 301,
+    "completados": 296,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-08T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 470,
+    "completados": 470,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-08T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2112,
+    "completados": 2099,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-08T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1006,
+    "completados": 1006,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-08T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1581,
+    "completados": 360,
+    "errores": 159
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-08T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1944,
+    "completados": 243,
+    "errores": 102
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-08T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1028,
+    "completados": 1010,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-08T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 406,
+    "completados": 400,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-08T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2282,
+    "completados": 297,
+    "errores": 160
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-08T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2457,
+    "completados": 2454,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-09T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1309,
+    "completados": 1305,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-09T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 618,
+    "completados": 606,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-09T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1197,
+    "completados": 1192,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-09T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2526,
+    "completados": 2476,
+    "errores": 50
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-09T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 664,
+    "completados": 663,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-09T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2536,
+    "completados": 2500,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-09T08:30:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1757,
+    "completados": 233,
+    "errores": 128
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-09T08:30:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1424,
+    "completados": 169,
+    "errores": 189
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-09T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1760,
+    "completados": 294,
+    "errores": 97
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-09T09:00:00",
+    "estado": "Parcial",
+    "datos_procesados": 895,
+    "completados": 449,
+    "errores": 56
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-09T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 705,
+    "completados": 47,
+    "errores": 66
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-09T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2050,
+    "completados": 2041,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-13T00:15:00",
+    "estado": "Fallido",
+    "datos_procesados": 2904,
+    "completados": 301,
+    "errores": 111
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-13T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1981,
+    "completados": 1946,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-13T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1451,
+    "completados": 1441,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-13T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1243,
+    "completados": 1243,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-13T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1848,
+    "completados": 1828,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-13T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2904,
+    "completados": 2868,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-13T08:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 867,
+    "completados": 158,
+    "errores": 159
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-13T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2760,
+    "completados": 2733,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-13T08:30:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1432,
+    "completados": 111,
+    "errores": 111
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-13T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2585,
+    "completados": 602,
+    "errores": 101
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-13T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1149,
+    "completados": 220,
+    "errores": 109
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-13T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1307,
+    "completados": 204,
+    "errores": 194
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-13T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1291,
+    "completados": 1269,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-13T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 857,
+    "completados": 841,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-13T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1111,
+    "completados": 1091,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-13T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1698,
+    "completados": 374,
+    "errores": 52
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-13T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 553,
+    "completados": 542,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-13T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 934,
+    "completados": 930,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-13T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 540,
+    "completados": 535,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-13T16:40:00",
+    "estado": "En ejecución",
+    "datos_procesados": 848,
+    "completados": 123,
+    "errores": 63
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-15T00:15:00",
+    "estado": "Fallido",
+    "datos_procesados": 1921,
+    "completados": 199,
+    "errores": 140
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-15T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2131,
+    "completados": 2110,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-15T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2704,
+    "completados": 2684,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-15T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2849,
+    "completados": 2828,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-15T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1286,
+    "completados": 1284,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-15T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1449,
+    "completados": 1425,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-15T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1485,
+    "completados": 1475,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-15T08:30:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2780,
+    "completados": 186,
+    "errores": 84
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-15T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2805,
+    "completados": 2749,
+    "errores": 56
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-15T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2122,
+    "completados": 134,
+    "errores": 194
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-15T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1886,
+    "completados": 412,
+    "errores": 67
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-15T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2189,
+    "completados": 2182,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-15T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2224,
+    "completados": 2218,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-15T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1898,
+    "completados": 1882,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "fecha": "2026-01-15T10:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1890,
+    "completados": 149,
+    "errores": 103
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-15T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2316,
+    "completados": 2293,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-15T11:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2009,
+    "completados": 1995,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-15T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 890,
+    "completados": 879,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-15T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2366,
+    "completados": 2324,
+    "errores": 42
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-15T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 217,
+    "completados": 214,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-15T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 895,
+    "completados": 161,
+    "errores": 100
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-15T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1609,
+    "completados": 1592,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-15T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2110,
+    "completados": 2084,
+    "errores": 26
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-19T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 857,
+    "completados": 851,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-19T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2124,
+    "completados": 2102,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-19T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1964,
+    "completados": 1949,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-19T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 2000,
+    "completados": 456,
+    "errores": 146
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-19T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 892,
+    "completados": 888,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-19T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1961,
+    "completados": 1956,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-19T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2746,
+    "completados": 2705,
+    "errores": 41
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-19T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2562,
+    "completados": 2546,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-19T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 263,
+    "completados": 262,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-19T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2501,
+    "completados": 2483,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-19T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1209,
+    "completados": 1196,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-19T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2638,
+    "completados": 2622,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-19T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1261,
+    "completados": 1248,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-19T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 701,
+    "completados": 143,
+    "errores": 134
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-19T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 675,
+    "completados": 664,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-19T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 951,
+    "completados": 940,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-19T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2266,
+    "completados": 2255,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-19T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 481,
+    "completados": 35,
+    "errores": 183
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-19T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 626,
+    "completados": 625,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-19T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 431,
+    "completados": 426,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-19T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1298,
+    "completados": 1275,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-19T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 235,
+    "completados": 56,
+    "errores": 183
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-19T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1700,
+    "completados": 253,
+    "errores": 177
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-19T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1834,
+    "completados": 1820,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-19T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2401,
+    "completados": 2383,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "fecha": "2026-01-19T18:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2382,
+    "completados": 2360,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-19T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2954,
+    "completados": 2940,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-01-19T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1496,
+    "completados": 259,
+    "errores": 119
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-01-19T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1190,
+    "completados": 1187,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-01-19T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1742,
+    "completados": 1719,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-01-19T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1875,
+    "completados": 298,
+    "errores": 61
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-01-19T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1443,
+    "completados": 1418,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-01-19T20:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1819,
+    "completados": 1819,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-01-19T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1470,
+    "completados": 1455,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-01-19T21:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 588,
+    "completados": 78,
+    "errores": 77
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-01-19T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1753,
+    "completados": 1739,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-19T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1388,
+    "completados": 1372,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-20T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1048,
+    "completados": 1029,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-20T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1426,
+    "completados": 1412,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-20T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 633,
+    "completados": 626,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-20T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 434,
+    "completados": 35,
+    "errores": 148
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-20T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1585,
+    "completados": 1566,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-20T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 843,
+    "completados": 832,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-20T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2766,
+    "completados": 2756,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-20T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2910,
+    "completados": 2868,
+    "errores": 42
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-20T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 662,
+    "completados": 651,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-20T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2804,
+    "completados": 2750,
+    "errores": 54
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-20T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1893,
+    "completados": 1873,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-20T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1746,
+    "completados": 1734,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-20T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2574,
+    "completados": 2547,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-20T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2391,
+    "completados": 585,
+    "errores": 133
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-20T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1038,
+    "completados": 1030,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-20T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2388,
+    "completados": 2366,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-20T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2044,
+    "completados": 2008,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-20T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1180,
+    "completados": 88,
+    "errores": 151
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-20T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1625,
+    "completados": 1618,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-20T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 371,
+    "completados": 371,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-20T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2629,
+    "completados": 2605,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-20T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 260,
+    "completados": 61,
+    "errores": 55
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-20T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2867,
+    "completados": 545,
+    "errores": 106
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-01-20T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1690,
+    "completados": 1680,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-01-20T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 604,
+    "completados": 598,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "fecha": "2026-01-20T18:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1723,
+    "completados": 1689,
+    "errores": 34
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-01-20T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1309,
+    "completados": 1303,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-01-20T19:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2544,
+    "completados": 472,
+    "errores": 189
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-01-20T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1754,
+    "completados": 1745,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-01-20T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 490,
+    "completados": 485,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-01-20T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 2452,
+    "completados": 365,
+    "errores": 197
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-01-20T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1323,
+    "completados": 1301,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-01-20T20:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1728,
+    "completados": 1701,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-01-20T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2821,
+    "completados": 2796,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-01-20T21:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1322,
+    "completados": 269,
+    "errores": 190
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "fecha": "2026-01-20T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 917,
+    "completados": 908,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-01-20T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2288,
+    "completados": 2266,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-20T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1487,
+    "completados": 1462,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-21T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1901,
+    "completados": 1866,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-21T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 606,
+    "completados": 606,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-21T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 490,
+    "completados": 489,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-21T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 1408,
+    "completados": 216,
+    "errores": 196
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-21T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2919,
+    "completados": 2912,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-21T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 918,
+    "completados": 906,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-21T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2968,
+    "completados": 2948,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-21T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1821,
+    "completados": 1805,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-21T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2542,
+    "completados": 2535,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-21T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1844,
+    "completados": 1831,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-21T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2591,
+    "completados": 2549,
+    "errores": 42
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-21T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2447,
+    "completados": 2444,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-21T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2631,
+    "completados": 2581,
+    "errores": 50
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-21T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2310,
+    "completados": 317,
+    "errores": 60
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-21T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2952,
+    "completados": 2922,
+    "errores": 30
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-21T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1112,
+    "completados": 1093,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-21T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 535,
+    "completados": 531,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-21T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 909,
+    "completados": 207,
+    "errores": 88
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-21T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 379,
+    "completados": 375,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-21T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 715,
+    "completados": 705,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-21T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 2854,
+    "completados": 574,
+    "errores": 147
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-21T17:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1416,
+    "completados": 283,
+    "errores": 200
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-21T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2574,
+    "completados": 2546,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-22T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 881,
+    "completados": 877,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-22T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2560,
+    "completados": 2510,
+    "errores": 50
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-22T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1936,
+    "completados": 1905,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-22T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 391,
+    "completados": 28,
+    "errores": 75
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-22T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1274,
+    "completados": 1274,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-22T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2358,
+    "completados": 2323,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-22T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1852,
+    "completados": 1817,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-22T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2760,
+    "completados": 2744,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-22T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1903,
+    "completados": 1885,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-22T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2396,
+    "completados": 2388,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-22T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2718,
+    "completados": 2688,
+    "errores": 30
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-22T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 497,
+    "completados": 492,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-22T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1788,
+    "completados": 274,
+    "errores": 58
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-22T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 677,
+    "completados": 673,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-22T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 768,
+    "completados": 757,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "fecha": "2026-01-22T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2418,
+    "completados": 2384,
+    "errores": 34
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-22T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2139,
+    "completados": 2108,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-22T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 520,
+    "completados": 27,
+    "errores": 66
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-22T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 341,
+    "completados": 339,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-22T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1114,
+    "completados": 1110,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-22T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1646,
+    "completados": 1640,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-22T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2985,
+    "completados": 2966,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-22T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2895,
+    "completados": 2868,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-23T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1582,
+    "completados": 1581,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-23T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1455,
+    "completados": 1454,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-23T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2971,
+    "completados": 2932,
+    "errores": 39
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-23T07:43:00",
+    "estado": "Fallido",
+    "datos_procesados": 1260,
+    "completados": 239,
+    "errores": 173
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-23T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 372,
+    "completados": 369,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-23T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2604,
+    "completados": 2580,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-23T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1015,
+    "completados": 1002,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-23T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2544,
+    "completados": 2507,
+    "errores": 37
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-23T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1100,
+    "completados": 1089,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-23T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1706,
+    "completados": 1700,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-23T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2725,
+    "completados": 2678,
+    "errores": 47
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-23T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1427,
+    "completados": 1419,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-23T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1390,
+    "completados": 104,
+    "errores": 185
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-23T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1601,
+    "completados": 1570,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-23T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 792,
+    "completados": 785,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-23T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1611,
+    "completados": 1606,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-23T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2090,
+    "completados": 518,
+    "errores": 75
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-23T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 345,
+    "completados": 341,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-23T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1278,
+    "completados": 1270,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-23T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1281,
+    "completados": 1270,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-23T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2227,
+    "completados": 2194,
+    "errores": 33
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-23T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 604,
+    "completados": 592,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-24T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1552,
+    "completados": 1550,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-24T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 597,
+    "completados": 588,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-24T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 589,
+    "completados": 583,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-24T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 854,
+    "completados": 845,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-24T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1585,
+    "completados": 1583,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-24T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 283,
+    "completados": 279,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-24T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2466,
+    "completados": 2439,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-24T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2895,
+    "completados": 2891,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-24T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2605,
+    "completados": 2577,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-24T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2256,
+    "completados": 2241,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-24T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 961,
+    "completados": 945,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-24T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1076,
+    "completados": 1067,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-24T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 781,
+    "completados": 776,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-24T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 808,
+    "completados": 794,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-24T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 383,
+    "completados": 79,
+    "errores": 95
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-24T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2984,
+    "completados": 2933,
+    "errores": 51
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-24T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2934,
+    "completados": 2922,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-24T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2594,
+    "completados": 2591,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-24T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1971,
+    "completados": 1958,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-24T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2831,
+    "completados": 2780,
+    "errores": 51
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-25T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1063,
+    "completados": 1049,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-25T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1334,
+    "completados": 1329,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-25T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 790,
+    "completados": 785,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-25T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1578,
+    "completados": 1562,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-25T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1139,
+    "completados": 1118,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-25T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 861,
+    "completados": 854,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-25T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1922,
+    "completados": 1919,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-25T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2504,
+    "completados": 2461,
+    "errores": 43
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-25T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 677,
+    "completados": 672,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-25T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2851,
+    "completados": 2824,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-25T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1452,
+    "completados": 1432,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-25T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1675,
+    "completados": 1642,
+    "errores": 33
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-25T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2240,
+    "completados": 2198,
+    "errores": 42
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-25T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1628,
+    "completados": 1624,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-25T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 615,
+    "completados": 88,
+    "errores": 172
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-25T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2729,
+    "completados": 2705,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-25T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 855,
+    "completados": 842,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-25T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 720,
+    "completados": 712,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-01-25T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2023,
+    "completados": 1997,
+    "errores": 26
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-01-25T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1453,
+    "completados": 1435,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-26T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1376,
+    "completados": 1370,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-26T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1673,
+    "completados": 1669,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-26T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1889,
+    "completados": 1876,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-26T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 882,
+    "completados": 871,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-26T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1665,
+    "completados": 1639,
+    "errores": 26
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-26T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 759,
+    "completados": 744,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-26T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1428,
+    "completados": 1407,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-26T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 462,
+    "completados": 458,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-26T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 772,
+    "completados": 770,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-26T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2905,
+    "completados": 2861,
+    "errores": 44
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-26T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1316,
+    "completados": 1292,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-26T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 253,
+    "completados": 250,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-26T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 651,
+    "completados": 645,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-26T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2711,
+    "completados": 336,
+    "errores": 112
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-26T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2496,
+    "completados": 2471,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-26T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1619,
+    "completados": 1602,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-26T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 556,
+    "completados": 553,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-26T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1901,
+    "completados": 186,
+    "errores": 55
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-26T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 388,
+    "completados": 381,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-26T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2980,
+    "completados": 2953,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-26T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2266,
+    "completados": 2224,
+    "errores": 42
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-27T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2796,
+    "completados": 2764,
+    "errores": 32
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-27T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1436,
+    "completados": 1408,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-27T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2130,
+    "completados": 2124,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-27T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1789,
+    "completados": 1761,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-27T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1099,
+    "completados": 1093,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-27T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 738,
+    "completados": 730,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-27T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1083,
+    "completados": 1076,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-27T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 709,
+    "completados": 702,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-27T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2788,
+    "completados": 2750,
+    "errores": 38
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-27T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1793,
+    "completados": 1784,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-27T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1699,
+    "completados": 1681,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-27T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2967,
+    "completados": 2959,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-27T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1026,
+    "completados": 1017,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-27T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 251,
+    "completados": 18,
+    "errores": 117
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-27T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 703,
+    "completados": 699,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-27T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1520,
+    "completados": 1509,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-27T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1344,
+    "completados": 1326,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-27T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2680,
+    "completados": 535,
+    "errores": 120
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-27T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1607,
+    "completados": 1603,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-27T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 925,
+    "completados": 915,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-27T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 591,
+    "completados": 581,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-28T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1444,
+    "completados": 1431,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-28T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2177,
+    "completados": 2174,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-28T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1699,
+    "completados": 1692,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-28T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2650,
+    "completados": 2630,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-28T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2626,
+    "completados": 2592,
+    "errores": 34
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-28T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 875,
+    "completados": 862,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-28T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 608,
+    "completados": 601,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-28T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2498,
+    "completados": 2449,
+    "errores": 49
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-28T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2522,
+    "completados": 2510,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-28T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 423,
+    "completados": 417,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-28T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1218,
+    "completados": 1217,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-28T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2358,
+    "completados": 2326,
+    "errores": 32
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-28T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 715,
+    "completados": 708,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-28T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1609,
+    "completados": 326,
+    "errores": 168
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-01-28T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 925,
+    "completados": 913,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-01-28T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1233,
+    "completados": 1215,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-28T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1230,
+    "completados": 1209,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-28T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2556,
+    "completados": 257,
+    "errores": 73
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-28T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1330,
+    "completados": 1309,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-28T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 710,
+    "completados": 700,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-01-28T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2759,
+    "completados": 2715,
+    "errores": 44
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-29T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 935,
+    "completados": 935,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-01-29T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1372,
+    "completados": 1350,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-01-29T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 398,
+    "completados": 391,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-01-29T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 294,
+    "completados": 294,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-01-29T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2414,
+    "completados": 2401,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-01-29T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2092,
+    "completados": 2087,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-29T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2482,
+    "completados": 2452,
+    "errores": 30
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-29T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2497,
+    "completados": 2470,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-01-29T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2822,
+    "completados": 2815,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-01-29T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1742,
+    "completados": 1735,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-01-29T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2345,
+    "completados": 2309,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-01-29T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1647,
+    "completados": 1623,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-01-29T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2802,
+    "completados": 2748,
+    "errores": 54
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-29T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2532,
+    "completados": 473,
+    "errores": 192
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "fecha": "2026-01-29T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 630,
+    "completados": 628,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-29T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 630,
+    "completados": 621,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-29T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2958,
+    "completados": 649,
+    "errores": 172
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-29T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2895,
+    "completados": 2870,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-29T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2407,
+    "completados": 2362,
+    "errores": 45
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-29T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 2252,
+    "completados": 260,
+    "errores": 109
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-30T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2951,
+    "completados": 2919,
+    "errores": 32
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-01-30T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 913,
+    "completados": 896,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-01-30T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1858,
+    "completados": 1852,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-30T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 368,
+    "completados": 30,
+    "errores": 90
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-30T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 336,
+    "completados": 332,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-30T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1626,
+    "completados": 291,
+    "errores": 133
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-30T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2729,
+    "completados": 2679,
+    "errores": 50
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-30T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1076,
+    "completados": 1073,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-30T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 2269,
+    "completados": 489,
+    "errores": 58
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-01-31T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1678,
+    "completados": 1675,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-01-31T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2411,
+    "completados": 150,
+    "errores": 159
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-01-31T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 251,
+    "completados": 250,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-01-31T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 291,
+    "completados": 29,
+    "errores": 113
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-01-31T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 559,
+    "completados": 559,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-01-31T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 552,
+    "completados": 552,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-01-31T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1245,
+    "completados": 117,
+    "errores": 91
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-01T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 440,
+    "completados": 439,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-01T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1585,
+    "completados": 246,
+    "errores": 69
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-01T10:15:00",
+    "estado": "Fallido",
+    "datos_procesados": 1464,
+    "completados": 342,
+    "errores": 137
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-01T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 656,
+    "completados": 36,
+    "errores": 198
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-01T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2857,
+    "completados": 2830,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-01T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 539,
+    "completados": 535,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-02-01T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 729,
+    "completados": 146,
+    "errores": 76
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-02-01T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1452,
+    "completados": 1432,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-02-01T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1577,
+    "completados": 1568,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-02-01T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1272,
+    "completados": 1258,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-02T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1270,
+    "completados": 1247,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-02-02T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1711,
+    "completados": 1698,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-02-02T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 647,
+    "completados": 646,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-02-02T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 623,
+    "completados": 614,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-02-02T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2085,
+    "completados": 2048,
+    "errores": 37
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-02-02T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1050,
+    "completados": 1043,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-02-02T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1787,
+    "completados": 1781,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00168",
+    "nombre": "Linea de crédito Masivo",
+    "fecha": "2026-02-02T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2865,
+    "completados": 2850,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00189",
+    "nombre": "Remates",
+    "fecha": "2026-02-02T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 721,
+    "completados": 710,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-02-02T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1590,
+    "completados": 1581,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-02-02T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1373,
+    "completados": 1371,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-02-02T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2633,
+    "completados": 2582,
+    "errores": 51
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-02-02T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2286,
+    "completados": 2252,
+    "errores": 34
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-02-02T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1915,
+    "completados": 1893,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-02T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1168,
+    "completados": 271,
+    "errores": 102
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-02-02T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1005,
+    "completados": 993,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-02-02T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 476,
+    "completados": 471,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-02T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2645,
+    "completados": 2630,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-02T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1403,
+    "completados": 227,
+    "errores": 75
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-02T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2041,
+    "completados": 2010,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-02T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2022,
+    "completados": 1987,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-02-02T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 658,
+    "completados": 122,
+    "errores": 110
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-02-02T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2976,
+    "completados": 2938,
+    "errores": 38
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-02-02T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1651,
+    "completados": 1647,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-02-02T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2992,
+    "completados": 2985,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "fecha": "2026-02-02T18:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2926,
+    "completados": 2913,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-02-02T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1531,
+    "completados": 1507,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-02-02T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2286,
+    "completados": 2275,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-02-02T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1100,
+    "completados": 1099,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-02-02T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2660,
+    "completados": 2653,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-02-02T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2891,
+    "completados": 2838,
+    "errores": 53
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-02-02T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1942,
+    "completados": 149,
+    "errores": 79
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-02-02T20:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2080,
+    "completados": 2052,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-02-02T21:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 314,
+    "completados": 48,
+    "errores": 141
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-02-02T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2597,
+    "completados": 2549,
+    "errores": 48
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-02-02T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 302,
+    "completados": 298,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-02-02T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1831,
+    "completados": 1796,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-03T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2087,
+    "completados": 2078,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-02-03T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2889,
+    "completados": 2870,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-02-03T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1320,
+    "completados": 1311,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-02-03T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1305,
+    "completados": 1293,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-02-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1873,
+    "completados": 1861,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-02-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2072,
+    "completados": 2064,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-02-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1444,
+    "completados": 1426,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00168",
+    "nombre": "Linea de crédito Masivo",
+    "fecha": "2026-02-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2188,
+    "completados": 2168,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-02-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 545,
+    "completados": 540,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-02-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1207,
+    "completados": 1200,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-02-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1456,
+    "completados": 1435,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-02-03T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 341,
+    "completados": 336,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-02-03T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1826,
+    "completados": 1801,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-03T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1800,
+    "completados": 355,
+    "errores": 174
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-02-03T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2077,
+    "completados": 2057,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-03T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2132,
+    "completados": 2108,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-03T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2585,
+    "completados": 640,
+    "errores": 156
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-03T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 935,
+    "completados": 920,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-03T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2865,
+    "completados": 2812,
+    "errores": 53
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-02-03T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1087,
+    "completados": 1077,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-02-03T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 641,
+    "completados": 640,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-02-03T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1612,
+    "completados": 1591,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-02-03T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 677,
+    "completados": 666,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-02-03T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2547,
+    "completados": 2521,
+    "errores": 26
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "fecha": "2026-02-03T18:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1671,
+    "completados": 1654,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-02-03T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1281,
+    "completados": 1275,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00192",
+    "nombre": "Baja de cuentas totem",
+    "fecha": "2026-02-03T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2638,
+    "completados": 2616,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00193",
+    "nombre": "Baja de cuentas Adobesing",
+    "fecha": "2026-02-03T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1601,
+    "completados": 1578,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-02-03T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2351,
+    "completados": 2321,
+    "errores": 30
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-02-03T20:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2161,
+    "completados": 133,
+    "errores": 137
+  },
+  {
+    "codigo_robot": "RPA00196",
+    "nombre": "rindegastos",
+    "fecha": "2026-02-03T20:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1904,
+    "completados": 315,
+    "errores": 89
+  },
+  {
+    "codigo_robot": "RPA00198",
+    "nombre": "Visor transaccional",
+    "fecha": "2026-02-03T20:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1126,
+    "completados": 1106,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00199",
+    "nombre": "Inactivacion Trabajadores Shift",
+    "fecha": "2026-02-03T21:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1765,
+    "completados": 269,
+    "errores": 200
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-02-03T21:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1680,
+    "completados": 1648,
+    "errores": 32
+  },
+  {
+    "codigo_robot": "RPA00200",
+    "nombre": "POR",
+    "fecha": "2026-02-03T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1483,
+    "completados": 1475,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00174",
+    "nombre": "SPR Recursos humanos",
+    "fecha": "2026-02-03T21:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2915,
+    "completados": 2870,
+    "errores": 45
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-02-03T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 707,
+    "completados": 697,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-04T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 395,
+    "completados": 389,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-02-04T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2311,
+    "completados": 2277,
+    "errores": 34
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-02-04T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 205,
+    "completados": 203,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-02-04T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2912,
+    "completados": 2901,
+    "errores": 11
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-02-04T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2484,
+    "completados": 2435,
+    "errores": 49
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-02-04T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1521,
+    "completados": 1512,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-02-04T08:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1954,
+    "completados": 166,
+    "errores": 152
+  },
+  {
+    "codigo_robot": "RPA00168",
+    "nombre": "Linea de crédito Masivo",
+    "fecha": "2026-02-04T08:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 706,
+    "completados": 165,
+    "errores": 65
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-02-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2709,
+    "completados": 2655,
+    "errores": 54
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-02-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1031,
+    "completados": 1013,
+    "errores": 18
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-02-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2927,
+    "completados": 2869,
+    "errores": 58
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-02-04T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2490,
+    "completados": 613,
+    "errores": 80
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-02-04T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2540,
+    "completados": 387,
+    "errores": 60
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-04T09:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 705,
+    "completados": 111,
+    "errores": 85
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-02-04T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 298,
+    "completados": 296,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-04T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2244,
+    "completados": 2228,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-04T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1419,
+    "completados": 152,
+    "errores": 106
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-04T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1823,
+    "completados": 1815,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-04T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2274,
+    "completados": 2239,
+    "errores": 35
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-02-04T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1707,
+    "completados": 1691,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-05T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1663,
+    "completados": 389,
+    "errores": 187
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-06T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1317,
+    "completados": 1313,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-06T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1195,
+    "completados": 237,
+    "errores": 175
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-07T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 866,
+    "completados": 149,
+    "errores": 158
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-08T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 793,
+    "completados": 56,
+    "errores": 196
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-09T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 2290,
+    "completados": 327,
+    "errores": 180
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-10T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1161,
+    "completados": 1147,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-02-10T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 977,
+    "completados": 975,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-02-10T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2067,
+    "completados": 2061,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-02-10T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1476,
+    "completados": 1454,
+    "errores": 22
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-02-10T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2938,
+    "completados": 2921,
+    "errores": 17
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-02-10T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 522,
+    "completados": 513,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-02-10T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2151,
+    "completados": 2139,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-02-10T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 892,
+    "completados": 882,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-02-10T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1090,
+    "completados": 1074,
+    "errores": 16
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-02-10T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1429,
+    "completados": 1406,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-02-10T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2806,
+    "completados": 2782,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-10T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 515,
+    "completados": 510,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-02-10T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1059,
+    "completados": 1058,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-02-10T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1897,
+    "completados": 1874,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-10T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1203,
+    "completados": 1194,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-10T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 796,
+    "completados": 131,
+    "errores": 81
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-10T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1753,
+    "completados": 1730,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-10T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2645,
+    "completados": 2633,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-02-10T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1248,
+    "completados": 1236,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-02-10T16:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1305,
+    "completados": 199,
+    "errores": 163
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-02-10T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1320,
+    "completados": 1301,
+    "errores": 19
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-02-10T17:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 461,
+    "completados": 47,
+    "errores": 142
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-02-11T00:15:00",
+    "estado": "Fallido",
+    "datos_procesados": 2954,
+    "completados": 582,
+    "errores": 179
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-02-11T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2163,
+    "completados": 2143,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-02-11T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 339,
+    "completados": 339,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-02-11T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2855,
+    "completados": 2803,
+    "errores": 52
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-02-11T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 591,
+    "completados": 581,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-02-11T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2174,
+    "completados": 2150,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-02-11T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2623,
+    "completados": 2576,
+    "errores": 47
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-02-11T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1212,
+    "completados": 1191,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-02-11T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1544,
+    "completados": 1539,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-02-11T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1508,
+    "completados": 240,
+    "errores": 92
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-02-11T09:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2742,
+    "completados": 566,
+    "errores": 103
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-02-11T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2771,
+    "completados": 2764,
+    "errores": 7
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-02-11T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1371,
+    "completados": 1365,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-02-11T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2419,
+    "completados": 2386,
+    "errores": 33
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-02-11T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1655,
+    "completados": 1632,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-02-11T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 915,
+    "completados": 220,
+    "errores": 98
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-02-11T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2488,
+    "completados": 2452,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-02-11T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1249,
+    "completados": 1244,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-03-03T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 464,
+    "completados": 462,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-03-03T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 368,
+    "completados": 362,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-03-03T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2885,
+    "completados": 2879,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-03-03T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2287,
+    "completados": 2266,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-03-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1132,
+    "completados": 1112,
+    "errores": 20
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-03-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1188,
+    "completados": 1167,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-03-03T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1707,
+    "completados": 1704,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-03-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 495,
+    "completados": 486,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-03-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1583,
+    "completados": 1552,
+    "errores": 31
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-03-03T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 320,
+    "completados": 315,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-03-03T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 479,
+    "completados": 471,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-03-03T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 726,
+    "completados": 716,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-03-03T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1044,
+    "completados": 1041,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-03-03T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2817,
+    "completados": 2765,
+    "errores": 52
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-03-03T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 273,
+    "completados": 268,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-03-03T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1472,
+    "completados": 1443,
+    "errores": 29
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-03-03T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1140,
+    "completados": 197,
+    "errores": 111
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-03-03T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 510,
+    "completados": 502,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-03-03T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1314,
+    "completados": 1313,
+    "errores": 1
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-03-03T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2061,
+    "completados": 2025,
+    "errores": 36
+  },
+  {
+    "codigo_robot": "RPA00179",
+    "nombre": "Desactivación de cuentas UXPOS",
+    "fecha": "2026-03-03T16:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 272,
+    "completados": 272,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00180",
+    "nombre": "Desactivación de cuentas DAD Tienda",
+    "fecha": "2026-03-03T17:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2438,
+    "completados": 2410,
+    "errores": 28
+  },
+  {
+    "codigo_robot": "RPA00170",
+    "nombre": "Pechera",
+    "fecha": "2026-03-03T17:40:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1265,
+    "completados": 1253,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00195",
+    "nombre": "Baja de cuentas Uber",
+    "fecha": "2026-03-03T18:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 524,
+    "completados": 522,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00194",
+    "nombre": "Baja de cuentas Cocha",
+    "fecha": "2026-03-03T18:40:00",
+    "estado": "Fallido",
+    "datos_procesados": 1970,
+    "completados": 254,
+    "errores": 192
+  },
+  {
+    "codigo_robot": "RPA00186",
+    "nombre": "Actualización Dólar",
+    "fecha": "2026-03-03T19:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2174,
+    "completados": 2133,
+    "errores": 41
+  },
+  {
+    "codigo_robot": "RPA00182",
+    "nombre": "Desactivación de cuentas DAD Transporte",
+    "fecha": "2026-03-03T19:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 838,
+    "completados": 832,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00188",
+    "nombre": "Descarga de archivo promociones",
+    "fecha": "2026-03-03T20:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2298,
+    "completados": 2258,
+    "errores": 40
+  },
+  {
+    "codigo_robot": "RPA00169",
+    "nombre": "Desvinculación DICOM continental",
+    "fecha": "2026-03-03T21:00:00",
+    "estado": "Fallido",
+    "datos_procesados": 1814,
+    "completados": 390,
+    "errores": 115
+  },
+  {
+    "codigo_robot": "RPA00004",
+    "nombre": "Cierre de tiendas",
+    "fecha": "2026-03-03T22:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 614,
+    "completados": 604,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-03-04T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1686,
+    "completados": 1677,
+    "errores": 9
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-03-04T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2526,
+    "completados": 2503,
+    "errores": 23
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-03-04T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2766,
+    "completados": 2751,
+    "errores": 15
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-03-04T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 897,
+    "completados": 895,
+    "errores": 2
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-03-04T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1134,
+    "completados": 1113,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-03-04T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2975,
+    "completados": 2969,
+    "errores": 6
+  },
+  {
+    "codigo_robot": "RPA00166",
+    "nombre": "Carga promociones Pangui",
+    "fecha": "2026-03-04T08:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 2070,
+    "completados": 304,
+    "errores": 68
+  },
+  {
+    "codigo_robot": "RPA00168",
+    "nombre": "Linea de crédito Masivo",
+    "fecha": "2026-03-04T08:00:00",
+    "estado": "En ejecución",
+    "datos_procesados": 1114,
+    "completados": 143,
+    "errores": 175
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-03-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1912,
+    "completados": 1908,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-03-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1799,
+    "completados": 1791,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-03-04T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 531,
+    "completados": 523,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-03-04T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 223,
+    "completados": 220,
+    "errores": 3
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-03-04T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 930,
+    "completados": 916,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-03-04T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2418,
+    "completados": 2410,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-03-04T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2080,
+    "completados": 2039,
+    "errores": 41
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-03-04T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1971,
+    "completados": 1959,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-03-04T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1400,
+    "completados": 1388,
+    "errores": 12
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-03-04T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1847,
+    "completados": 174,
+    "errores": 136
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-03-04T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2188,
+    "completados": 2178,
+    "errores": 10
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-03-04T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 244,
+    "completados": 244,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-03-04T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1951,
+    "completados": 1913,
+    "errores": 38
+  },
+  {
+    "codigo_robot": "RPA00173",
+    "nombre": "Ofertas tiendas locales",
+    "fecha": "2026-03-05T00:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2980,
+    "completados": 2928,
+    "errores": 52
+  },
+  {
+    "codigo_robot": "RPA00181",
+    "nombre": "Desactivación ODBMS",
+    "fecha": "2026-03-05T02:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1269,
+    "completados": 1244,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00156",
+    "nombre": "Validación de folios",
+    "fecha": "2026-03-05T04:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 441,
+    "completados": 433,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00178",
+    "nombre": "Cierre de reclamos cancel site",
+    "fecha": "2026-03-05T07:43:00",
+    "estado": "Exitoso",
+    "datos_procesados": 665,
+    "completados": 661,
+    "errores": 4
+  },
+  {
+    "codigo_robot": "RPA00175",
+    "nombre": "Cierre de reclamos",
+    "fecha": "2026-03-05T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2756,
+    "completados": 2732,
+    "errores": 24
+  },
+  {
+    "codigo_robot": "RPA00001",
+    "nombre": "Pareo de marcaje",
+    "fecha": "2026-03-05T08:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2033,
+    "completados": 2006,
+    "errores": 27
+  },
+  {
+    "codigo_robot": "RPA00185",
+    "nombre": "Eliminación de cuentas wmos",
+    "fecha": "2026-03-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1059,
+    "completados": 1038,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00164",
+    "nombre": "Reseteo de cuentas",
+    "fecha": "2026-03-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2229,
+    "completados": 2216,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00165",
+    "nombre": "Códigos rojos",
+    "fecha": "2026-03-05T08:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1709,
+    "completados": 1684,
+    "errores": 25
+  },
+  {
+    "codigo_robot": "RPA00002",
+    "nombre": "Pago factura",
+    "fecha": "2026-03-05T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 988,
+    "completados": 988,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00155",
+    "nombre": "Cambio de estado ASL",
+    "fecha": "2026-03-05T09:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1184,
+    "completados": 1179,
+    "errores": 5
+  },
+  {
+    "codigo_robot": "RPA00106",
+    "nombre": "Mt3",
+    "fecha": "2026-03-05T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1919,
+    "completados": 1893,
+    "errores": 26
+  },
+  {
+    "codigo_robot": "RPA00177",
+    "nombre": "Eficiencia",
+    "fecha": "2026-03-05T09:30:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2943,
+    "completados": 2886,
+    "errores": 57
+  },
+  {
+    "codigo_robot": "RPA00147",
+    "nombre": "Línea de credito",
+    "fecha": "2026-03-05T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 236,
+    "completados": 236,
+    "errores": 0
+  },
+  {
+    "codigo_robot": "RPA00143",
+    "nombre": "Desbloqueo de cliente A1",
+    "fecha": "2026-03-05T10:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2588,
+    "completados": 2567,
+    "errores": 21
+  },
+  {
+    "codigo_robot": "RPA00176",
+    "nombre": "Flujo comunicacional",
+    "fecha": "2026-03-05T10:15:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2913,
+    "completados": 2905,
+    "errores": 8
+  },
+  {
+    "codigo_robot": "RPA00163",
+    "nombre": "Carga SFTP",
+    "fecha": "2026-03-05T11:30:00",
+    "estado": "Fallido",
+    "datos_procesados": 1148,
+    "completados": 116,
+    "errores": 87
+  },
+  {
+    "codigo_robot": "RPA00003",
+    "nombre": "Quiebres tiendas",
+    "fecha": "2026-03-05T12:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1925,
+    "completados": 1911,
+    "errores": 14
+  },
+  {
+    "codigo_robot": "RPA00151",
+    "nombre": "Cobros incorrectos",
+    "fecha": "2026-03-05T13:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 2213,
+    "completados": 2200,
+    "errores": 13
+  },
+  {
+    "codigo_robot": "RPA00191",
+    "nombre": "Takary",
+    "fecha": "2026-03-05T14:00:00",
+    "estado": "Exitoso",
+    "datos_procesados": 1866,
+    "completados": 1836,
+    "errores": 30
+  }
+]
